@@ -1,4 +1,4 @@
-## World
+## Worlds
 * [Swamp](Swamp)
 * Spidercave
 * Ancient Town
