@@ -1,5 +1,5 @@
 # World
-* Swamp
+* [Swamp](Swamp)
 * Spidercave
 * Ancient Town
 * Lava
