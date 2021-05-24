@@ -37,5 +37,17 @@
    * Reset to 0 after 99.
 3. Life
    * Remaining life before game credits
+   * If no more credits available, it goes to main menu
 4. Player
 5. Monster
+
+# Credits
+[[/manual/credits.png]]
+
+* Choose with horizontal direction
+* Press fire to validate
+
+| Label | Description |
+| :---: | --- |
+| **Yes** | Continue to last level lost |
+| **No** | Go to main menu |
