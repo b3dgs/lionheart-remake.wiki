@@ -19,7 +19,7 @@
 | [[/world/lava/potionbig.gif]] | Potion Big | Fill health |
 | [[/world/lava/life.gif]] | Life | Increase life count |
 | [[/world/lava/meltingplatform.gif]] | Melting Platform | Melt on top |
-| [[/world/lava/floatercube.gif]] | Floater Cube | Fall and float, move on hit |
+| [[/world/lava/floatercube.png]] | Floater Cube | Fall and float, move on hit |
 | [[/world/lava/hotfireball.gif]] | Hot Fireball | Raise on delay |
 | [[/world/lava/fireballlittle.gif]] | Fireball Little | Fall and move |
 | [[/world/lava/fireballmedium.gif]] | Fireball Medium| Fall and move |
