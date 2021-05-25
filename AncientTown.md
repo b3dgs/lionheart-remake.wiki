@@ -38,4 +38,4 @@
 | [[/world/ancienttown/canon2.png]] | Canon 2 | Fire on delay |
 | [[/world/ancienttown/canon3.gif]] | Canon 3 | Fire on delay to player |
 | [[/world/ancienttown/executioner.gif]] | Executioner | Patrol and attack on sight |
-| [[/world/ancienttown/gobelin.gif]] | Gobelin | Throw on delay |
+| [[/world/ancienttown/gobelin.png]] | Gobelin | Throw on delay |
