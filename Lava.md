@@ -5,7 +5,7 @@
 
 
 # Themes
-[[/world/lava/background.png]]
+[[[/world/lava/background.png]]]
 
 # Stages
 [[/world/lava/stage_mini.png]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/lava/stage9.png)
