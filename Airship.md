@@ -22,10 +22,10 @@
 | [[/world/airship/dragon1.gif]] | Dragon 1 | Patrol and fire on delay |
 | [[/world/airship/dragon2.gif]] | Dragon 2 | Patrol and fire on delay |
 | [[/world/airship/dragon3.gif]] | Dragon 3 | Spawn and move |
-| [[/world/airship/gobelin.gif]] | Gobelin | Throw on delay |
+| [[/world/airship/gobelin.png]] | Gobelin | Throw on delay |
 | [[/world/airship/canon1.gif]] | Canon 1 | Track player and fire on delay |
 | [[/world/airship/canon2.gif]] | Canon 2 | Fire on delay |
-| [[/world/airship/catapult.gif]] | Catapult | Launch on hit |
+| [[/world/airship/catapult.png]] | Catapult | Launch on hit |
 | [[/world/airship/spikebowl.png]] | Spike Bowl | Rotate around |
 | [[/world/airship/platform.png]] | Platform | Rotate around |
 | [[/world/airship/guard.gif]] | Guard | Patrol and attack to player |
