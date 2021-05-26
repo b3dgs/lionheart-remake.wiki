@@ -5,7 +5,6 @@
 [[[/world/secret/stage_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/secret/stage10.png)
 
 # Objects
-
 | Object | Name | Description |
 | :---: | --- | --- |
 | [[/world/secret/talisment.gif]] | Talisment | Increases talisment count |
