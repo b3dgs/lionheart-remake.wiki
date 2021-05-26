@@ -1,7 +1,7 @@
 ## Worlds
 * [Swamp](Swamp)
 * [Spidercave](Spidercave)
-* [Ancient Town](AncientTown)
+* [AncientTown](AncientTown)
 * [Lava](Lava)
 * [Secret](Secret)
 * [Airship](Airship)
