@@ -1,3 +1,8 @@
+# Picture
+| [[/world/tower/picture.png]] |
+| :---: |
+| **Valdyn had penetrated Norka's defenses<br/>and now saw the citadel looming before him.<br/>At the bottom he saw an entrance...** |
+
 # Theme
 [[/world/tower/background.png]]
 
