@@ -1,10 +1,10 @@
 ## Worlds
 * [Swamp](Swamp)
-* Spidercave
-* Ancient Town
-* Lava
-* Secret
-* Airship
-* Dragonfly
-* Tower
-* Norka
+* [Spidercave](Spidercave)
+* [Ancient Town](AncientTown)
+* [Lava](Lava)
+* [Secret](Secret)
+* [Airship](Airship)
+* [Dragonfly](Dragonfly)
+* [Tower](Tower)
+* [Norka](Norka)
