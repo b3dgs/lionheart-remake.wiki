@@ -3,7 +3,6 @@
 | :---: |
 | **Valdyn finally emerged from the swamps.<br/>In the distance he could see the ancient<br/>city on the border of Norka's country.<br/>** |
 
-
 # Themes
 | Dusk | Dawn | Day |
 | --- | --- | --- |
@@ -17,13 +16,12 @@
 | 3 | [[[/world/ancienttown/stage3_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/ancienttown/stage8.png) |
 
 # Objects
-
 | Object | Name | Description |
 | :---: | --- | --- |
 | [[/world/ancienttown/talisment.gif]] | Talisment | Increases talisment count |
 | [[/world/ancienttown/potionlittle.gif]] | Potion Little | Restore one health |
 | [[/world/ancienttown/potionbig.gif]] | Potion Big | Fill health |
-| [[/world/ancienttown/life.gif]] | Life | Increase life count|
+| [[/world/ancienttown/life.gif]] | Life | Increase life count |
 | [[/world/ancienttown/sword2.gif]] | Sword 2 | Set damages value to 2 |
 | [[/world/ancienttown/sword3.gif]] | Sword 3 | Set damages value to 3 |
 | [[/world/ancienttown/turningcube.gif]] | Turning Cube | Patrol on line |
