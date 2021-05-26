@@ -3,7 +3,6 @@
 | :---: |
 | **Nothing could be done. Valdyn would have<br/>to make the entire journey on foot.<br/>He sighed and entered the swamps.** |
 
-
 # Themes
 | Dusk | Dawn | Day |
 | --- | --- | --- |
@@ -23,7 +22,7 @@
 | [[/world/swamp/talisment.gif]] | Talisment | Increases talisment count |
 | [[/world/swamp/potionlittle.gif]] | Potion Little | Restore one health |
 | [[/world/swamp/potionbig.gif]] | Potion Big | Fill health |
-| [[/world/swamp/life.gif]] | Life | Increase life count|
+| [[/world/swamp/life.gif]] | Life | Increase life count |
 | [[/world/swamp/sword2.gif]] | Sword 2 | Set damages value to 2 |
 | [[/world/swamp/sheet.png]] | Sheet | Collidable scenery |
 | [[/world/swamp/turningauto.gif]] | Turning Auto | Collidable scenery with periodic rotation |
