@@ -3,7 +3,6 @@
 | :---: |
 | **Valdyn left the city of ancient horrors<br/>behind him. Before him lay a wasteland<br/>immersed in boiling lava.** |
 
-
 # Themes
 [[/world/lava/background.png]]
 
@@ -11,7 +10,6 @@
 [[[/world/lava/stage_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/lava/stage9.png)
 
 # Objects
-
 | Object | Name | Description |
 | :---: | --- | --- |
 | [[/world/lava/talisment.gif]] | Talisment | Increases talisment count |
@@ -22,6 +20,6 @@
 | [[/world/lava/floatercube.png]] | Floater Cube | Fall and float, move on hit |
 | [[/world/lava/hotfireball.gif]] | Hot Fireball | Raise on delay |
 | [[/world/lava/fireballlittle.gif]] | Fireball Little | Fall and move |
-| [[/world/lava/fireballmedium.gif]] | Fireball Medium| Fall and move |
-| [[/world/lava/fireballbig.gif]] | Fireball Big| Fall and move |
-| [[/world/lava/geyzer.gif]] | Fireball Big| Raise on delay |
+| [[/world/lava/fireballmedium.gif]] | Fireball Medium | Fall and move |
+| [[/world/lava/fireballbig.gif]] | Fireball Big | Fall and move |
+| [[/world/lava/geyzer.gif]] | Geyzer | Raise on delay |
