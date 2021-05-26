@@ -21,8 +21,8 @@
 
 | Label | Description |
 | :---: | --- |
-| **Difficulty** | Change game difficulty (Normal: default, Hard: Enemies with twice health, Lionhard: More difficult) |
-| **Joystick** | Joystick configuration (1 button: jump with direction, 2 buttons: jump with button) |
+| **Difficulty** | Change game difficulty (**Normal**: default, **Hard**: Enemies with twice health, **Lionhard**: More difficult) |
+| **Joystick** | Joystick configuration (**1 button**: jump with direction, **2 buttons**: jump with button) |
 | **Soundtest** | Press fire to play music |
 | **Done** | Go back main menu |
 
