@@ -1,3 +1,8 @@
+# Picture
+| [[/world/dragonfly/picture.png]] |
+| :---: |
+| **Valdyn freed his dragon from the wreck of<br/>the destroyed air-ship. Feeling safer, he<br/>flew off to Norka's flying citadel.** |
+
 # Theme
 [[/world/dragonfly/background.png]]
 
