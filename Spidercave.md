@@ -5,7 +5,6 @@
 | 2 | [[[/world/spidercave/red/stage2_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/spidercave2/stage4.png) |
 
 # Objects
-
 | Object | Name | Description |
 | :---: | --- | --- |
 | [[/world/spidercave/red/talisment.gif]] | Talisment | Increases talisment count |
