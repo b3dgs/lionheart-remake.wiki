@@ -1,7 +1,7 @@
 # Picture
 | [[/world/ancienttown/picture.png]] |
 | :---: |
-| **Valdyn finally emerged from the swamps.<br/>In the distance he could see the ancient<br/>city on the border of Norka's country.<br/>** |
+| **Valdyn finally emerged from the swamps.<br/>In the distance he could see the ancient<br/>city on the border of Norka's country.** |
 
 # Themes
 | Dusk | Dawn | Day |
