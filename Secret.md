@@ -17,4 +17,4 @@
 | [[/world/secret/platform.png]] | Platform | Rotate around |
 | [[/world/secret/bird.gif]] | Bird | Stop vertical movement on hit, or hurt |
 | [[/world/secret/crawling.gif]] | Crawling | Can walk, turn and jump |
-| [[/world/secret/canon.gif]] | Canon | Fire on delay |
+| [[/world/secret/canon.png]] | Canon | Fire on delay |
