@@ -2,7 +2,10 @@
 [[/world/secret/background.png]]
 
 # Stage
-[[[/world/secret/stage_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/secret/stage10.png)
+| Stage | Image |
+| --- | --- |
+| 1 | [[[/world/secret/stage_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/secret/stage10.png) |
+| 1 (hard) | [[[/world/secret/stage_hard_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/secret/stage10_hard.png) |
 
 # Objects
 | Object | Name | Description |
