@@ -7,7 +7,11 @@
 [[/world/lava/background.png]]
 
 # Stages
-[[[/world/lava/stage_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/lava/stage9.png)
+| Stage | Image |
+| --- | --- |
+| 1 | [[[/world/lava/stage_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/lava/stage9.png) |
+| 1 (hard) | [[[/world/lava/stage_hard_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/lava/stage9_hard.png) |
+
 
 # Objects
 | Object | Name | Description |
