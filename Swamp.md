@@ -16,7 +16,7 @@
 | 2 | [[[/world/swamp/stage2_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/swamp/stage3.png) |
 | 2 (hard) | [[[/world/swamp/stage2_hard_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/swamp/stage3_hard.png) |
 | 3 | [[[/world/swamp/stage3_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/swamp/stage5.png) |
-| 3 (hard) | [[[/world/swamp/stage3hard_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/swamp/stage5_hard.png) |
+| 3 (hard) | [[[/world/swamp/stage3_hard_mini.png]]](https://raw.githubusercontent.com/b3dgs/lionheart-remake/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/levels/swamp/stage5_hard.png) |
 
 # Objects
 
