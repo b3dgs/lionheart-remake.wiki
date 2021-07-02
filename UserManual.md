@@ -51,3 +51,9 @@
 | :---: | --- |
 | **Yes** | Continue to last level lost |
 | **No** | Go to main menu |
+
+# Cheats
+Same as original : move down, press "pause", CTRL + PAGE_DOWN
+Screen will shake
+* CTRL_RIGHT: free fly with mouse (pc) / directional keys
+* F1-F10 & 1-5: Stage jump
