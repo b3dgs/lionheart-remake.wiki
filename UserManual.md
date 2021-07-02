@@ -1,3 +1,13 @@
+***
+| Table |
+|:---:|
+| [Menu](#menu) |
+| [Options](#options) |
+| [Scene](#scene) |
+| [Credits](#credits) |
+| [Cheats](#cheats) |
+***
+
 # Menu
 ## Main
 [[/manual/main.png]]
