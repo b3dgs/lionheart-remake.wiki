@@ -7,6 +7,7 @@
 | [Credits](#credits) |
 | [Cheats](#cheats) |
 | [Properties](#properties) |
+| [Limitation](#limitation) |
 ***
 
 # Menu
@@ -80,3 +81,8 @@ You can customize game properties, but it has no be yet fully tested with all co
 It is possible to play wide screen (16:9), even extra wide (21:9).
 Simply change resolution.width & resolution.height.
 Example, original game as widescreen (16:9) with: resolution.width=853 resolution.height=480
+
+# Limitation
+* No fullscreen support for the moment
+* No joypad
+* Only (pc) keyboard with arrowkeys and CTR_L and (android) virtual keyboard
