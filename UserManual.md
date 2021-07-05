@@ -1,6 +1,7 @@
 ***
 | Table |
 |:---:|
+| [Controls](#controls) |
 | [Menu](#menu) |
 | [Options](#options) |
 | [Scene](#scene) |
@@ -9,6 +10,32 @@
 | [Properties](#properties) |
 | [Limitation](#limitation) |
 ***
+
+# Controls
+* ### Computer
+  * Arrowkeys
+    * Menu interaction
+    * Player movement
+  * CTRL_RIGHT
+    * Intro skip / Menu validation
+    * Player attack
+  * P: Game pause
+  * ESC: Ask for exit, ESC again will exit, CTRL_RIGHT will cancel
+
+
+* ### Android
+  * Menu / Intro
+    * Validation / Skip: Double touch screen
+    * Go up: Touch screen upper part
+    * Go down: Touch screen lower part
+    * Go left: Touch screen left part
+    * Go right: Touch screen right part
+  * Player
+    * J: Jump
+    * F: Attack
+    * <: Move left
+    * \>: Move right
+    * \\/: Crouch
 
 # Menu
 ## Main
