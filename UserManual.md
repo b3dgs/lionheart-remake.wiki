@@ -60,7 +60,7 @@
 
 | Label | Description |
 | :---: | --- |
-| **Difficulty** | Change game difficulty (**Normal**: default, **Hard**: Enemies with twice health, **Lionhard**: More difficult) |
+| **Difficulty** | Change game difficulty (**Normal**: default, **Hard**: Alternative stages, **Lionhard**: Enemies with twice health) |
 | **Joystick** | Joystick configuration (**1 button**: jump with direction, **2 buttons**: jump with button) |
 | **Soundtest** | Press fire to play music |
 | **Done** | Go back main menu |
