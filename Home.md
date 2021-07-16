@@ -1,4 +1,12 @@
-![Lionheart](https://github.com/b3dgs/lionheart-remake/blob/master/lionheart-game/src/main/resources/com/b3dgs/lionheart/intro/part1/title.png)
+***
+| Table |
+|:---:|
+| [Presentation](#presentation) |
+| [General features](#general-features) |
+| [User Manual](https://github.com/b3dgs/lionheart-remake/wiki/UserManual) |
+| [Guide](https://github.com/b3dgs/lionheart-remake/wiki/Guide) |
+| [Screenshots](https://github.com/b3dgs/lionheart-remake/wiki/Screenshots) |
+***
 
 ## Presentation
 
@@ -40,9 +48,3 @@ Each area has its own elements, monsters...
 
 * #### __Special__
 >  * Level editor
-
-## [UserManual](UserManual)
-
-## [Guide](Guide)
-
-## [Screenshots](Screenshots)
