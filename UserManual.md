@@ -1,15 +1,36 @@
 ***
 | Table |
 |:---:|
+| [Launcher](#launcher) |
 | [Controls](#controls) |
 | [Menu](#menu) |
 | [Options](#options) |
 | [Scene](#scene) |
 | [Credits](#credits) |
 | [Cheats](#cheats) |
-| [Properties](#properties) |
-| [Limitation](#limitation) |
 ***
+
+# Launcher
+[[/manual/launcher.png]]
+* Lang: List of game languages
+* Scale & Ratio: Based on original one, provide a perfect scaled resolution with custom ratio
+* Available: List of supported screen resolution
+* Resolution: Current resolution (can be manually edited)
+* Hz: List of supported refresh rate
+* Windowed: selected = windowed, unselected = true fullscreen
+    * Note: Windowed mode with max screen resolution will provide full windowed mode
+* Music & Sfx: Volume level
+* Stages: Selection of stages set
+* Strategy: Advanced flag to balance between loading speed and memory usage
+* Parallel: Allow parallel loading
+* VSync: selected = GPU sync (no screen tearing, low cpu usage, some input latency), unselected = CPU sync (low latency, adapted to VRR)
+* Raster: selected = enable raster bar effect (more colors), unselected = disable raster bar
+* Hud: Visible = control global hud visibility, Sword = display sword level (not visible on original game)
+* Zoom: Game scene clip scaled ratio (original game scene is clipped at 280x208 instead of 320x240)
+* Gamepad: List of detected gamepad by index
+* Setup Keyboard & Gamepad: Customize input keys
+* Play: Save settings and start game (exit launcher on started)
+* Exit: Save settings and exit launcher
 
 # Controls
 * ### Computer
@@ -21,7 +42,7 @@
     * Player attack
   * P: Game pause
   * ESC: Ask for exit, ESC again will exit, CTRL_RIGHT will cancel
-
+  * Mouse: menu click
 
 * ### Android
   * Menu / Intro
@@ -40,7 +61,6 @@
 # Menu
 ## Main
 [[/manual/main.png]]
-
 * Change with vertical direction
 * Press fire to validate
 
@@ -53,7 +73,6 @@
 
 ## Options
 [[/manual/options.png]]
-
 * Change with vertical direction
 * Choose option with horizontal direction
 * Press fire to validate on **Done**
@@ -82,7 +101,6 @@
 
 # Credits
 [[/manual/credits.png]]
-
 * Choose with horizontal direction
 * Press fire to validate
 
@@ -92,24 +110,8 @@
 | **No** | Go to main menu |
 
 # Cheats
-Same as original : move down, press "pause", CTRL + PAGE_DOWN
-Screen will shake
-* CTRL_RIGHT: free fly with mouse (pc) / directional keys
-* F1-F10 & 1-5: Stage jump
-
-# Properties
-You can customize game properties, but it has no be yet fully tested with all configurations.
-* Open lionheart JAR with 7zip or alternative (even windows unzip should work)
-* Navigate to com\b3dgs\lionheart\
-* Open lionheart.properties
-* Modify values
-* Replace with yours
-
-It is possible to play wide screen (16:9), even extra wide (21:9).
-Simply change resolution.width & resolution.height.
-Example, original game as widescreen (16:9) with: resolution.width=853 resolution.height=480
-
-# Limitation
-* No fullscreen support for the moment
-* No joypad
-* Only (pc) keyboard with arrowkeys and CTR_L and (android) virtual keyboard
+* Move mouse (cursor will be visible), and right click somewhere to popup cheats menu.
+* Same as original : move down, press "pause", CTRL + PAGE_DOWN
+    * Screen will shake
+    * CTRL_RIGHT: free fly with mouse (pc) / directional keys
+    * F1-F10 & 1-5: Stage jump
